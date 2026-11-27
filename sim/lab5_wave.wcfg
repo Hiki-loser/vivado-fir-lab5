@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_fir_lab5_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_fir_lab5" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="6,750.000 ns"></ZoomEndTime>
+      <Cursor1Time time="0.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+   </column_width_setting>
+   <WVObjectSize size="12" />
+   <wvobject fp_name="/tb_fir_lab5/board_pass/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_lab5/board_pass/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_lab5/board_pass/input_valid" type="logic">
+      <obj_property name="ElementShortName">input_valid</obj_property>
+      <obj_property name="ObjectShortName">input_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_lab5/board_pass/input_ready" type="logic">
+      <obj_property name="ElementShortName">input_ready</obj_property>
+      <obj_property name="ObjectShortName">input_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_lab5/board_pass/input_q" type="array">
+      <obj_property name="ElementShortName">input_q[319:0]</obj_property>
+      <obj_property name="ObjectShortName">input_q[319:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_lab5/board_pass/result_valid" type="logic">
+      <obj_property name="ElementShortName">result_valid</obj_property>
+      <obj_property name="ObjectShortName">result_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_lab5/board_pass/result" type="array">
+      <obj_property name="ElementShortName">result[319:0]</obj_property>
+      <obj_property name="ObjectShortName">result[319:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_lab5/board_pass/checked" type="array">
+      <obj_property name="ElementShortName">checked[3:0]</obj_property>
+      <obj_property name="ObjectShortName">checked[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_lab5/state_pass" type="array">
+      <obj_property name="ElementShortName">state_pass[2:0]</obj_property>
+      <obj_property name="ObjectShortName">state_pass[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_lab5/state_fail" type="array">
+      <obj_property name="ElementShortName">state_fail[2:0]</obj_property>
+      <obj_property name="ObjectShortName">state_fail[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_lab5/display_pass" type="array">
+      <obj_property name="ElementShortName">display_pass[10:0]</obj_property>
+      <obj_property name="ObjectShortName">display_pass[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_lab5/display_fail" type="array">
+      <obj_property name="ElementShortName">display_fail[10:0]</obj_property>
+      <obj_property name="ObjectShortName">display_fail[10:0]</obj_property>
+   </wvobject>
+</wave_config>

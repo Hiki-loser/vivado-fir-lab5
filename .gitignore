@@ -1,0 +1,13 @@
+/.Xil/
+/build/
+/FIR_20x32/*
+!/FIR_20x32/FIR_20x32.xpr
+/FIR_DSP/
+/IP核配置.docx
+/项目5-流水线与并行处理.pptx
+/验证结果.md
+/~$*
+*.jou
+*.log
+*.pb
+*.wdb
